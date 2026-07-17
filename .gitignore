@@ -1,0 +1,42 @@
+# Local agent and workspace state
+/.agents/
+/.codex/
+/.tmp-credit-audit/
+
+# Source course archives and student materials
+/2021-2022年/
+/2022-2023年/
+/2023-2024年/
+/2024-2025年/
+/2022版本科班大纲/
+
+# Generated design and manual assets
+/design_package/
+/manual_assets/
+/manual_render/
+
+# Application runtime data and user uploads
+/accreditation-system/data/
+/accreditation-system/uploads/
+*.log
+
+# Generated binary deliverables in the workspace root
+/*.docx
+/*.xlsx
+/*.pptx
+/*.pdf
+/*.zip
+/*.csv
+
+# Dependencies, caches, and local settings
+node_modules/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>专业认证达成评价平台</title>
+    <link rel="stylesheet" href="/styles.css?v=14" />
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">评</div>
+          <div><strong>专业认证</strong><span>达成评价平台</span></div>
+        </div>
+        <nav id="nav"></nav>
+        <div class="sidebar-foot"><span id="roleScopeLabel">当前角色</span><strong id="roleScopeValue">系统管理员</strong></div>
+      </aside>
+      <main class="shell">
+        <header class="topbar">
+          <div class="page-heading"><h1 id="pageTitle">达成评价驾驶舱</h1><p id="pageSub">培养方案、毕业要求、指标点和课程支撑关系总览</p></div>
+          <div class="top-actions">
+            <select id="roleSelector" title="切换演示账号" aria-label="切换演示账号"></select>
+            <select id="planSelector" title="选择专业与培养方案"></select>
+            <select id="cohortSelector" title="选择评价年级" aria-label="选择评价年级"></select>
+            <a id="exportMatrix" class="primary" href="/api/matrix.csv">导出支撑矩阵</a>
+          </div>
+        </header>
+        <section id="content"></section>
+      </main>
+    </div>
+    <script src="/app.js?v=14"></script>
+  </body>
+</html>
